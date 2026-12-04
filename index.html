@@ -1,0 +1,201 @@
+```html
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CM25112 - Travel World</title>
+    <link rel="stylesheet" href="tailwind.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .home {
+            text-align: center;
+            padding: 40px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .destinations {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            width: 280px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px #aaa;
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .price {
+            font-weight: bold;
+        }
+
+        .booking {
+            padding: 25px;
+            text-align: center;
+        }
+
+        form {
+            max-width: 400px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body class="bg-blue-100">
+
+   
+    <header class="bg-gradient-to-r from-sky-400 to-blue-500 text-black">
+        <h1>SHAGUN TRAVELS</h1>
+        <p>Your Journey, Our Responsibility!</p>
+        <p>USN: CM25112</p>
+    </header>
+
+   
+    <nav class="bg-blue-900">
+        <a href="#home" class="text-white">Home</a>
+        <a href="#destinations" class="text-white">Destinations</a>
+        <a href="#booking" class="text-white">Booking</a>
+        <a href="#contact" class="text-white">Contact</a>
+    </nav>
+
+  
+    <section class="home bg-gradient-to-br from-sky-400 to-blue-300 text-black" id="home">
+        <h2 class="text-black">Explore The Beautiful World</h2>
+        <p>Discover amazing places and enjoy your holidays.</p>
+    </section>
+
+   
+    <h2 id="destinations" class="text-blue-600">Popular Destinations</h2>
+
+    <section class="destinations">
+
+        <div class="card bg-white">
+            <img src="img 1.jpg" >
+            <h3 class="text-blue-600">JAIPUR</h3>
+            <p>Enjoy beautiful beaches and water sports.</p>
+            <p>Duration: 3 Days</p>
+            <p class="price text-green-600">Price: ₹5000</p>
+        </div>
+
+        <div class="card bg-white">
+            <img src="img 2.jpg" >
+            <h3 class="text-blue-600">AGRA</h3>
+            <p>Enjoy mountains and snowfall.</p>
+            <p>Duration: 5 Days</p>
+            <p class="price text-green-600">Price: ₹8000</p>
+        </div>
+
+        <div class="card bg-white">
+            <img src="img 3.jpg" >
+            <h3 class="text-blue-600">HIMACHAL</h3>
+            <p>Explore forts and beautiful palaces.</p>
+            <p>Duration: 2 Days</p>
+            <p class="price text-green-600">Price: ₹4000</p>
+        </div>
+
+    </section>
+
+    <!-- BOOKING FORM -->
+    <section class="booking bg-sky-100" id="booking">
+        <h2 class="text-blue-600">Tour Booking Enquiry</h2>
+
+        <form id="bookingForm" class="bg-white">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+
+            <select required>
+                <option value="">Select Destination</option>
+                <option>AGRA</option>
+                <option>JAIPUR</option>
+                <option>HIMACHAL</option>
+            </select>
+
+            <input type="date" required>
+            <textarea placeholder="Your Enquiry"></textarea>
+
+            <button type="submit" class="bg-blue-500 text-white">
+                Submit
+            </button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-blue-900 text-white">
+        <h3>SHAGUN TRAVELS</h3>
+        <p>Email: shaguntravels@gmail.com</p>
+        <p>Phone: 9876543210</p>
+        <p>Address: Nagpur, Maharashtra</p>
+        <p>Copyright © 2026 Shagun Travels</p>
+    </footer>
+
+    <script>
+        document.getElementById("bookingForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            alert("Your enquiry submitted successfully!");
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>

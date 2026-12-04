@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   BookNest Store
+  </title>
+  <!-- Use the original CSS file supplied by college. Do not edit it. -->
+  <link href="tailwind.css" rel="stylesheet"/>
+  <style>
+   /* CSS GUIDE: edit the selector for the part of the page you want to change. */
+/* Simple extra styling. Tailwind file above remains unchanged. */
+* {
+    box-sizing:border-box
+}
+html {
+    scroll-behavior:smooth
+}
+body {
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f5f7fb;
+    color:#182238
+}
+.container {
+    width:90%;
+    max-width:1100px;
+    margin:auto
+}
+header {
+    background:#14213d;
+    color:white;
+    padding:18px 0
+}
+.nav {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:18px
+}
+.logo {
+    font-size:22px;
+    font-weight:bold
+}
+nav {
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap
+}
+nav a {
+    color:white;
+    text-decoration:none;
+    font-size:14px
+}
+nav a:hover {
+    color:#8ee5d1
+}
+.hero {
+    background:linear-gradient(120deg,#14213d,#245b78,#239b8e);
+    color:white;
+    padding:65px 0
+}
+.tag {
+    color:#a9f2dc;
+    font-weight:bold;
+    letter-spacing:2px;
+    font-size:12px
+}
+h1 {
+    font-size:clamp(34px,5vw,56px);
+    max-width:720px;
+    margin:15px 0
+}
+.hero p {
+    max-width:650px;
+    line-height:1.7;
+    color:#e5efff
+}
+.btn {
+    display:inline-block;
+    background:#9df0db;
+    color:#14213d;
+    padding:12px 18px;
+    border:0;
+    border-radius:7px;
+    font-weight:bold;
+    text-decoration:none;
+    cursor:pointer;
+    margin-top:10px
+}
+section {
+    padding:48px 0
+}
+.heading {
+    margin-bottom:22px
+}
+.heading h2 {
+    font-size:29px;
+    margin:0 0 8px
+}
+.heading p {
+    color:#64708a;
+    margin:0;
+    line-height:1.6
+}
+.cards {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px
+}
+.card,.extra-card,.form-box {
+    background:white;
+    border:1px solid #e1e7ef;
+    border-radius:13px;
+    overflow:hidden;
+    box-shadow:0 5px 18px #1822380b
+}
+.photo {
+    height:170px;
+    background:linear-gradient(135deg,#d9f3ed,#e4eaff);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    font-size:48px
+}
+.photo img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    position:absolute;
+    inset:0
+}
+.card-content {
+    padding:18px
+}
+.card h3,.extra-card h3 {
+    margin:0 0 8px
+}
+.card p,.extra-card p {
+    color:#64708a;
+    line-height:1.5;
+    margin:7px 0
+}
+.price {
+    font-weight:bold;
+    color:#087f70
+}
+.small-link {
+    display:inline-block;
+    margin-top:8px;
+    color:#2457a7;
+    font-weight:bold;
+    text-decoration:none
+}
+.soft {
+    background:#edf2f8
+}
+.extras {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px
+}
+.extra-card {
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:20px
+}
+.extra-card span {
+    font-size:30px
+}
+.search {
+    width:100%;
+    max-width:360px;
+    padding:11px;
+    border:1px solid #ccd5e2;
+    border-radius:7px;
+    margin:0 0 20px
+}
+.form-box {
+    padding:22px;
+    max-width:720px
+}
+.form-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px
+}
+label {
+    display:block;
+    font-weight:bold;
+    font-size:14px;
+    margin-bottom:6px
+}
+input,select,textarea {
+    width:100%;
+    padding:11px;
+    border:1px solid #ccd5e2;
+    border-radius:7px;
+    font:inherit
+}
+textarea {
+    min-height:90px
+}
+.full {
+    grid-column:1/-1
+}
+#message {
+    color:#087f70;
+    font-weight:bold;
+    min-height:22px
+}
+footer {
+    background:#14213d;
+    color:white;
+    padding:26px 0
+}
+footer p {
+    color:#d3deef;
+    font-size:14px
+}
+@media(max-width:700px) {
+    .nav {
+        align-items:flex-start;
+        flex-direction:column
+    }
+    .cards,.extras {
+        grid-template-columns:1fr
+    }
+    .form-grid {
+        grid-template-columns:1fr
+    }
+}
+  </style>
+ </head>
+ <body>
+  <!-- HEADER / NAVBAR: edit logo and navigation links here -->
+  <header>
+   <div class="container mx-auto nav">
+    <div class="logo">
+     BookNest Store
+    </div>
+    <nav>
+     <a href="#home">
+      Home
+     </a>
+     <a href="#items">
+      Featured Books
+     </a>
+     <a href="#about">
+      Explore Categories
+     </a>
+     <a href="#enquiry">
+      Enquiry
+     </a>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <!-- HERO SECTION: top banner and main heading -->
+   <section class="hero" id="home">
+    <div class="container mx-auto">
+     <div class="tag">
+      READ • IMAGINE • GROW
+     </div>
+     <h1>
+      A good book opens a new world.
+     </h1>
+     <p>
+      Find inspiring reads, popular titles and timeless stories in our online bookstore.
+     </p>
+     <a class="btn rounded-lg" href="#items">
+      Explore Now ↓
+     </a>
+    </div>
+   </section>
+   <!-- ITEMS SECTION: edit the cards/items below -->
+   <section id="items">
+    <div class="container mx-auto">
+     <div class="heading">
+      <h2>
+       Featured Books
+      </h2>
+      <p>
+       Explore a few reader favourites.
+      </p>
+     </div>
+     <input aria-label="Search cards" class="search" id="searchBox" placeholder="Search featured books..." type="text"/>
+     <div class="cards grid grid-cols-1 md:grid-cols-3 gap-6" id="cardList">
+      <article class="card item-card rounded-xl shadow">
+       <div class="photo">
+        <span class="photo-icon">
+         📘
+        </span>
+        <img alt="Atomic Habits" onerror="this.style.display='none'" src="images/atomic-habits.jpg"/>
+       </div>
+       <div class="card-content">
+        <h3>
+         Atomic Habits
+        </h3>
+        <p>
+         James Clear • Self Improvement
+        </p>
+        <p class="price">
+         ₹399
+        </p>
+        <a class="small-link" href="#enquiry">
+         Enquire now →
+        </a>
+       </div>
+      </article>
+      <article class="card item-card rounded-xl shadow">
+       <div class="photo">
+        <span class="photo-icon">
+         📗
+        </span>
+        <img alt="The Alchemist" onerror="this.style.display='none'" src="images/alchemist.jpg"/>
+       </div>
+       <div class="card-content">
+        <h3>
+         The Alchemist
+        </h3>
+        <p>
+         Paulo Coelho • Fiction
+        </p>
+        <p class="price">
+         ₹299
+        </p>
+        <a class="small-link" href="#enquiry">
+         Enquire now →
+        </a>
+       </div>
+      </article>
+      <article class="card item-card rounded-xl shadow">
+       <div class="photo">
+        <span class="photo-icon">
+         📕
+        </span>
+        <img alt="Wings of Fire" onerror="this.style.display='none'" src="images/wings-of-fire.jpg"/>
+       </div>
+       <div class="card-content">
+        <h3>
+         Wings of Fire
+        </h3>
+        <p>
+         A. P. J. Abdul Kalam • Biography
+        </p>
+        <p class="price">
+         ₹250
+        </p>
+        <a class="small-link" href="#enquiry">
+         Enquire now →
+        </a>
+       </div>
+      </article>
+     </div>
+     <p id="noResult" style="display:none">
+      No matching items found.
+     </p>
+    </div>
+   </section>
+   <!-- ABOUT / FEATURES SECTION -->
+   <section class="soft" id="about">
+    <div class="container mx-auto">
+     <div class="heading">
+      <h2>
+       Explore Categories
+      </h2>
+      <p>
+       Here are some highlights you can explore.
+      </p>
+     </div>
+     <div class="extras">
+      <article class="extra-card">
+       <span>
+        📖
+       </span>
+       <div>
+        <h3>
+         Fiction
+        </h3>
+        <p>
+         Stories and imaginative worlds.
+        </p>
+       </div>
+      </article>
+      <article class="extra-card">
+       <span>
+        💡
+       </span>
+       <div>
+        <h3>
+         Technology
+        </h3>
+        <p>
+         Books to build new skills.
+        </p>
+       </div>
+      </article>
+      <article class="extra-card">
+       <span>
+        🌟
+       </span>
+       <div>
+        <h3>
+         Biography
+        </h3>
+        <p>
+         Real stories and inspiration.
+        </p>
+       </div>
+      </article>
+     </div>
+    </div>
+   </section>
+   <!-- ENQUIRY FORM SECTION -->
+   <section id="enquiry">
+    <div class="container mx-auto">
+     <div class="heading">
+      <h2>
+       Book Enquiry
+      </h2>
+      <p>
+       Ask about a book or its availability.
+      </p>
+     </div>
+     <div class="form-box">
+      <form class="form-grid" id="enquiryForm">
+       <div>
+        <label for="name">
+         Full Name *
+        </label>
+        <input id="name" placeholder="Enter your name" required="" type="text"/>
+       </div>
+       <div>
+        <label for="email">
+         Email *
+        </label>
+        <input id="email" placeholder="Enter email" required="" type="email"/>
+       </div>
+       <div>
+        <label for="phone">
+         Mobile Number
+        </label>
+        <input id="phone" pattern="[0-9]{10}" placeholder="10 digit mobile number" type="tel"/>
+       </div>
+       <div>
+        <label for="interest">
+         Select Book
+        </label>
+        <select id="interest">
+         <option value="">
+          Choose one
+         </option>
+         <option>
+          Atomic Habits
+         </option>
+         <option>
+          The Alchemist
+         </option>
+         <option>
+          Wings of Fire
+         </option>
+        </select>
+       </div>
+       <div class="full">
+        <label for="note">
+         Message
+        </label>
+        <textarea id="note" placeholder="Write your message"></textarea>
+       </div>
+       <div class="full">
+        <button class="btn rounded-lg" type="submit">
+         Submit Enquiry
+        </button>
+        <p id="message" role="status">
+        </p>
+       </div>
+      </form>
+     </div>
+    </div>
+   </section>
+  </main>
+  <!-- FOOTER SECTION -->
+  <footer>
+   <div class="container mx-auto">
+    <strong>
+     BookNest Store
+    </strong>
+    <p>
+     Email: info@example.com | Phone: +91 98765 43210
+    </p>
+    <p>
+     © 2026 BookNest Store. All rights reserved.
+    </p>
+   </div>
+  </footer>
+  <!-- JAVASCRIPT: search filter and enquiry form actions -->
+  <script>
+   // 1. Search: hide cards that do not match the typed text.
+const searchBox = document.getElementById("searchBox");
+const cards = document.querySelectorAll(".item-card");
+searchBox.addEventListener("input", function() {
+  let visibleCount = 0;
+  cards.forEach(function(card) {
+    const text = card.innerText.toLowerCase();
+    const match = text.includes(searchBox.value.toLowerCase());
+    card.style.display = match ? "block" : "none";
+    if (match) visibleCount++;
+  });
+  document.getElementById("noResult").style.display = visibleCount === 0 ? "block" : "none";
+});
+// 2. Form: stop page refresh and show a message using DOM.
+document.getElementById("enquiryForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+  const userName = document.getElementById("name").value;
+  document.getElementById("message").textContent = "Thank you, " + userName + "! Your enquiry is submitted.";
+  this.reset();
+});
+  </script>
+ </body>
+</html>
